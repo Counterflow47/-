@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>公共聊天室</title>
+    <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="page-shell">
+    <div class="background-glow glow-1"></div>
+    <div class="background-glow glow-2"></div>
+
+    <section class="login-panel" id="loginPanel">
+        <div class="login-card glass-card">
+            <div class="brand-badge">JAVA CHAT</div>
+            <h1>欢迎来到公共聊天室</h1>
+            <p>输入一个新昵称，加入同一个聊天室和大家一起聊天。</p>
+            <div class="login-form">
+                <label for="usernameInput">昵称</label>
+                <input id="usernameInput" type="text" maxlength="16" placeholder="例如：天奇_01" />
+                <button id="joinBtn" class="primary-btn">进入聊天室</button>
+                <div class="helper-text">昵称支持中文、字母、数字、_、-，长度 2-16 位</div>
+                <div id="loginError" class="error-text"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chat-panel hidden" id="chatPanel">
+        <aside class="sidebar glass-card">
+            <div>
+                <div class="room-tag">Single Room</div>
+                <h2>公共聊天室</h2>
+                <p class="sidebar-desc">所有用户都在同一个房间聊天，消息会实时刷新。</p>
+            </div>
+
+            <div class="me-box">
+                <span class="me-label">当前身份</span>
+                <strong id="currentUser">未登录</strong>
+            </div>
+
+            <div class="online-box">
+                <div class="online-head">
+                    <span>在线成员</span>
+                    <span class="online-count" id="onlineCount">0</span>
+                </div>
+                <ul id="onlineUsers" class="online-list"></ul>
+            </div>
+
+            <button id="logoutBtn" class="ghost-btn">退出聊天室</button>
+        </aside>
+
+        <main class="chat-main glass-card">
+            <header class="chat-header">
+                <div>
+                    <h3>聊天室消息</h3>
+                    <p>大家都在这里聊天</p>
+                </div>
+                <div class="status-pill" id="statusText">连接中...</div>
+            </header>
+
+            <div class="message-list" id="messageList"></div>
+
+            <footer class="chat-footer">
+                <div class="input-wrap">
+                    <textarea id="messageInput" rows="1" maxlength="300" placeholder="输入消息，按 Enter 发送，Shift + Enter 换行"></textarea>
+                    <button id="sendBtn" class="primary-btn send-btn">发送</button>
+                </div>
+                <div class="footer-tip">单条消息最多 300 字</div>
+            </footer>
+        </main>
+    </section>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>
