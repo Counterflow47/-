@@ -22,8 +22,6 @@ java_web_chatroom_bundle/
 
 ## 二、在 IntelliJ IDEA 中运行
 
-1. 打开 IntelliJ IDEA，选择 `Open`。
-2. 找到并打开本项目的根目录 `java_web_chatroom_bundle`。
-3. 在左侧项目目录树中，展开找到 `src/TCP/Server.java` 文件。
-4. 右键点击 `Server.java` 代码区，选择 `Run 'Server.main()'` 启动服务器。
-5. 等待控制台提示启动成功后，打开浏览器访问：`http://localhost:9999/` 即可进入并使用聊天室客户端。
+1. 在左侧项目目录树中，展开找到 `src/TCP/Server.java` 文件。
+2. 右键点击 `Server.java` 代码区，选择 `Run 'Server.main()'` 启动服务器。
+3. 等待控制台提示启动成功后，打开浏览器访问：`http://localhost:9999/` 即可进入并使用聊天室客户端。
